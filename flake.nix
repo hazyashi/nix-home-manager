@@ -9,7 +9,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nixgl.url = "github:nix-community/nixGL";
-  };
+    };
 
   outputs =
     { nixpkgs, home-manager, nixgl, ... }:
@@ -18,6 +18,9 @@
       pkgs = nixpkgs.legacyPackages.${system};
     in
     {
+    environment.systemPackages = with pkgs; [
+
+      ];
       homeConfigurations."kanade" = home-manager.lib.homeManagerConfiguration {
         inherit pkgs;
 
