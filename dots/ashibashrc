@@ -1,0 +1,65 @@
+# -----------------------------------------------------
+# INIT
+# -----------------------------------------------------
+
+# -----------------------------------------------------
+# Exports
+# -----------------------------------------------------
+export EDITOR=hx
+
+export PATH="/usr/lib/ccache/bin/:$PATH"
+export PATH=$PATH:~/.cargo/bin/
+export PATH=$PATH:~/.local/bin/
+export PATH=$PATH:/usr/sbin
+export PATH=$PATH:~/.local/lib/python3.14/site-packages/pip
+
+# -----------------------------------------------------
+# CUSTOMIZATION
+# -----------------------------------------------------
+
+# Prompt
+  eval "$(starship init bash)"
+
+# Auto Start
+  fastfetch
+
+# -----------------------------------------------------
+# ALIASES
+# -----------------------------------------------------
+
+alias c='clear'
+alias ls='eza -a --icons=always'
+alias ll='eza -al --icons=always'
+alias lt='eza -a --tree --level=1 --icons=always'
+alias shutdown='systemctl poweroff'
+alias wifi='nmtui'
+
+alias update-grub='sudo grub2-mkconfig -o /boot/grub2/grub.cfg'
+
+alias pronoun-update='sudo dnf update'
+alias ct='clocktemp'
+alias helix='hx'
+alias superfile='spf'
+alias ff='fastfetch'
+alias hf='hyfetch'
+alias clean='sudo dnf clean all' #clear package manager cache
+alias autoremove='sudo dnf autoremove' #remove unneeded/unused packages
+alias ls-repos='ls /etc/yum.repos.d/' #view repo list
+alias ls-flatpak='flatpak list' #self explanatory lmfao
+alias cpuinfo=`less /proc/cpuinfo`
+
+# Vencord lol
+alias vencord='sh -c "$(curl -sS https://raw.githubusercontent.com/Vendicated/VencordInstaller/main/install.sh)"'
+
+# yt-dlp aliases
+
+alias dlp='yt-dlp -S res,ext:mp4:m4a --recode mp4 -o "~/Videos/yt-dlp/ \%(upload_date)s\%(title)s [%(id)s].%(ext)s"'
+
+alias dlp-mp3='yt-dlp -P "~/Music/yt-dlp/" -t mp3 --embed-thumbnail --add-metadata --metadata-from-title "%(title)s" --parse-metadata "title:%(title)s" --parse-metadata "uploader:%(artist)s" --output "%(title)s.%(ext)s"'
+
+# basically a text file down here to remind rania of some commands because shes a dumbass
+
+# fzf = search files
+# systemd-analyze = show boot times
+# df -lh = view filesystem
+# less /proc/cpuinfo = cpu info
