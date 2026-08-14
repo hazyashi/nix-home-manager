@@ -1,13 +1,22 @@
 { config, lib, pkgs, nixgl, ... }: {
 
  imports = [
-
+   
+  # Desktop Settings
+  ./dots/kde.nix
+  # Program imports
+  ./programs/utils.nix       # General Utilities
+  ./programs/tty.nix         # Cli & Tui Programs
+  ./programs/media.nix       # Multimedia Programs
+  #./programs/davinci-resolve.nix
   ];
+  # GPU & Hardware Accelleration
+  targets.genericLinux.enable = true;
+  targets.genericLinux.gpu.enable = true;
   # Home Manager needs a bit of information about you and the paths it should
   # manage.
   home.username = "kanade";
   home.homeDirectory = "/home/kanade";
-
   # XDG user Dirs & Desktop Entries
   home.activation.linkDesktopApplications = {
     after = [
@@ -24,8 +33,11 @@
   # xdg
   xdg.enable = true;
   xdg.mime.enable = true;
-  xdg.systemDirs.data = [ "${config.xdg.dataHome}/nix-desktop-files" ];
-
+    xdg.systemDirs.data = [ 
+    "${config.xdg.dataHome}/nix-desktop-files" 
+    "/usr/share"
+    "/usr/local/share"
+  ];
   # This value determines the Home Manager release that your configuration is
   # compatible with. This helps avoid breakage when a new Home Manager release
   # introduces backwards incompatible changes.
@@ -37,16 +49,9 @@
 
   # Packages
   nixpkgs.config.allowUnfree = true; # Allow Proprietary Software
-  home.packages = with pkgs; [
-    # using software that requires hardware GPU acceleration is a pain in the ass on none nixos systems
-    # so just dont do it lol.
-
-    # cli utils
-    git
-    helix
-    starship
-    # tui utils
-    # fonts
+  nixpkgs.config.allowUnfreePredicate = (_:true);
+  home.packages = with pkgs; [ # I organize Packages into the /programs directory !!
+    
     # # It is sometimes useful to fine-tune packages, for example, by applying
     # # overrides. You can do that directly here, just don't forget the
     # # parentheses. Maybe you want to install Nerd Fonts with a limited number of
@@ -63,15 +68,17 @@
   # General Dot File Symlinks
   xdg.configFile."fastfetch".source = ./dots/fastfetch;
   xdg.configFile."niri".source = ./dots/niri;
+  xdg.configFile."helix".source = ./dots/helix;
+  xdg.configFile."superfile".source = ./dots/superfile;
   # Bashrc Config
   programs.bash.enable = true;
   programs.bash.initExtra = builtins.readFile ./dots/ashibashrc;
   # Git Config
   programs.git = {
     enable = true;
-    userName = "ashi";
-    userEmail = "hazyashi@proton.me";
-    extraConfig = {
+    settings = {
+      user.name = "ashi";
+      user.email = "hazyashi@proton.me";
       init.defaultBranch = "main";
      };
     };
@@ -81,12 +88,10 @@
     # Configuration written to ~/.config/starship.toml
     settings = {
       # add_newline = false;
-
       # character = {
       #   success_symbol = "[➜](bold green)";
       #   error_symbol = "[➜](bold red)";
       # };
-
       # package.disabled = true;
     };
   };
@@ -104,7 +109,7 @@
     #   org.gradle.daemon.idletimeout=3600000
     # '';
   };
-
+  
   # Home Manager can also manage your environment variables through
   # 'home.sessionVariables'. These will be explicitly sourced when using a
   # shell provided by Home Manager. If you don't want to manage your shell
@@ -124,7 +129,6 @@
   home.sessionVariables = {
      EDITOR = "hx";
   };
-
   # Let Home Manager install and manage itself.
   programs.home-manager.enable = true;
 }
