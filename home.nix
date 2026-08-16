@@ -1,13 +1,21 @@
 { config, lib, pkgs, nixgl, ... }: {
 
  imports = [
-   
+  # Dots
+  ./dots/systemd.nix
+  ./dots/bashrc.nix
+  ./dots/starship.nix
+  ./dots/git.nix
   # Desktop Settings
   ./dots/kde.nix
   # Program imports
+  ./programs/fonts.nix       # User Fonts
   ./programs/utils.nix       # General Utilities
   ./programs/tty.nix         # Cli & Tui Programs
   ./programs/media.nix       # Multimedia Programs
+  ./programs/game.nix        # Game Software
+  ./programs/dev.nix         # Development Tools
+  ./programs/wm.nix          # Window Manager
   #./programs/davinci-resolve.nix
   ];
   # GPU & Hardware Accelleration
@@ -17,7 +25,9 @@
   # manage.
   home.username = "kanade";
   home.homeDirectory = "/home/kanade";
-  # XDG user Dirs & Desktop Entries
+
+
+  # Desktop Entries
   home.activation.linkDesktopApplications = {
     after = [
       "writeBoundary"
@@ -30,13 +40,13 @@
       cp -Lr ${config.home.homeDirectory}/.nix-profile/share/applications/* ${config.xdg.dataHome}/nix-desktop-files/applications/
     '';
   };
-  # xdg
+  # XDG User Dirs!!
   xdg.enable = true;
   xdg.mime.enable = true;
-    xdg.systemDirs.data = [ 
-    "${config.xdg.dataHome}/nix-desktop-files" 
-    "/usr/share"
-    "/usr/local/share"
+  xdg.systemDirs.data = [ "${config.xdg.dataHome}/nix-desktop-files"
+  "${config.home.homeDirectory}/.nix-profile/share"
+  "usr/share"
+  "usr/local/share"
   ];
   # This value determines the Home Manager release that your configuration is
   # compatible with. This helps avoid breakage when a new Home Manager release
@@ -66,35 +76,13 @@
     # '')
   ];
   # General Dot File Symlinks
+  xdg.configFile."kitty".source = ./dots/kitty;
   xdg.configFile."fastfetch".source = ./dots/fastfetch;
   xdg.configFile."niri".source = ./dots/niri;
   xdg.configFile."helix".source = ./dots/helix;
   xdg.configFile."superfile".source = ./dots/superfile;
-  # Bashrc Config
-  programs.bash.enable = true;
-  programs.bash.initExtra = builtins.readFile ./dots/ashibashrc;
-  # Git Config
-  programs.git = {
-    enable = true;
-    settings = {
-      user.name = "ashi";
-      user.email = "hazyashi@proton.me";
-      init.defaultBranch = "main";
-     };
-    };
-  # Starship Config
-  programs.starship = {
-    enable = true;
-    # Configuration written to ~/.config/starship.toml
-    settings = {
-      # add_newline = false;
-      # character = {
-      #   success_symbol = "[➜](bold green)";
-      #   error_symbol = "[➜](bold red)";
-      # };
-      # package.disabled = true;
-    };
-  };
+  xdg.configFile."waybar".source = ./dots/waybar;
+  xdg.configFile."wallpapers".source = ./dots/wallpapers;
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
   # plain files is through 'home.file'.
   home.file = {

@@ -1,21 +1,23 @@
 { config, pkgs, ... }: {
 
   home.packages = with pkgs; [
-    # Browser
-    librewolf
-    # Text Editor
+    # Browser!!
+    # librewolf
+    # Text Editor!!
     zed-editor
-    # Media Player
-    mpv
-    # Terminal Emulator
+    # Image Viewer
+    qview
+    # Document Viewer
+    llpp
+    # Terminal Emulator!!
     kitty
-    # Download Clients
+    # Download Clients!!
     qbittorrent
-    # General Utilities
-    gearlever      # Appimage Management
+    # General Utilities!!
+    # gearlever      # Appimage Management # Fails to build on current flake.lock
     warehouse      # Flatpak Management
     openrgb        # RGB Lighting config
-    picard         # Music tagging 
+    ktailctl       # Tailscale Gui
 
  ];  
 }

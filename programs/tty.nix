@@ -2,19 +2,23 @@
 
   home.packages = with pkgs; [
    # cli utils
-    git
-    helix
-    starship
+    git                # Version Control
+    helix              # Text Editor
+    starship           # Shell Prompt
     yt-dlp
     fastfetch
     hyfetch
     # tui utils
-    btop-rocm # System Monitor
-    nvtopPackages.amd
-    htop
-    yazi # Terminal File Manager
-    superfile
-    termusic
+    btop-rocm          # System Monitor
+    nvtopPackages.amd  # GPU Monitor
+    htop               # Processes
+    yazi               # File Manager
+    superfile          # File Manager
+    bluetuith          # Bluetooth Manager
+    pulsemixer         # Audio Output
+    termusic           # Music Player
+    # Stupids
+    oneko
 
   ];  
 }
