@@ -29,7 +29,7 @@
   snes9x         # snes
   # Compatibility !!
   protonplus
-  protontricks
+  # protontricks
 
   # Misc
   # cutentr

@@ -6,11 +6,11 @@
     # Text Editor!!
     zed-editor
     # Image Viewer
-    qview
+    # qview
     # Document Viewer
     llpp
     # Terminal Emulator!!
-    kitty
+    # kitty
     # Download Clients!!
     qbittorrent
     # General Utilities!!

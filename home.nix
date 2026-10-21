@@ -1,4 +1,4 @@
-{ config, lib, pkgs, nixgl, ... }: {
+{ config, lib, pkgs, ... }: {
 
  imports = [
   # Dots
@@ -20,7 +20,7 @@
   ];
   # GPU & Hardware Accelleration
   targets.genericLinux.enable = true;
-  targets.genericLinux.gpu.enable = true;
+  targets.genericLinux.gpu.enable = false;
   # Home Manager needs a bit of information about you and the paths it should
   # manage.
   home.username = "kanade";
@@ -45,8 +45,6 @@
   xdg.mime.enable = true;
   xdg.systemDirs.data = [ "${config.xdg.dataHome}/nix-desktop-files"
   "${config.home.homeDirectory}/.nix-profile/share"
-  "usr/share"
-  "usr/local/share"
   ];
   # This value determines the Home Manager release that your configuration is
   # compatible with. This helps avoid breakage when a new Home Manager release

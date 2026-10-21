@@ -2,7 +2,7 @@
 
 home.packages = with pkgs; [
   # Media Player!!
-  mpv
+  # mpv
 
   # Image View & Editors!!
   # kdePackages.gwenview # Better as system package
@@ -12,8 +12,8 @@ home.packages = with pkgs; [
 
   # Music Players!!
   kdePackages.elisa  # Local File Player
-  feishin            # Jellyfin / Navidrome Player
-  strawberry         # local files, opensubsonic, and spotify client
+  # feishin            # Jellyfin / Navidrome Player
+  # strawberry         # local files, opensubsonic, and spotify client
   # General Utils!!
   # makemkv          # Better as System Package
   picard             # Music Tagging
