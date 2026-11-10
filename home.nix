@@ -14,8 +14,8 @@
   ./programs/tty.nix         # Cli & Tui Programs
   ./programs/media.nix       # Multimedia Programs
   ./programs/game.nix        # Game Software
-  ./programs/dev.nix         # Development Tools
-  ./programs/wm.nix          # Window Manager
+  #./programs/dev.nix         # Development Tools
+  #./programs/wm.nix          # Window Manager
   #./programs/davinci-resolve.nix
   ];
   # General Dot File Symlinks
