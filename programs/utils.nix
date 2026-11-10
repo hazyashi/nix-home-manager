@@ -4,7 +4,7 @@
     # Browser!!
     # librewolf
     # Text Editor!!
-    zed-editor
+    # zed-editor
     # Image Viewer
     # qview
     # Document Viewer

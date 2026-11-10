@@ -18,6 +18,14 @@
   ./programs/wm.nix          # Window Manager
   #./programs/davinci-resolve.nix
   ];
+  # General Dot File Symlinks
+  xdg.configFile."fastfetch".source = ./dots/fastfetch;
+  xdg.configFile."niri".source = ./dots/niri;
+  xdg.configFile."helix".source = ./dots/helix;
+  xdg.configFile."superfile".source = ./dots/superfile;
+  xdg.configFile."waybar".source = ./dots/waybar;
+  xdg.configFile."wallpapers".source = ./dots/wallpapers;
+    
   # GPU & Hardware Accelleration
   targets.genericLinux.enable = true;
   targets.genericLinux.gpu.enable = false;
@@ -73,14 +81,6 @@
     #   echo "Hello, ${config.home.username}!"
     # '')
   ];
-  # General Dot File Symlinks
-  xdg.configFile."kitty".source = ./dots/kitty;
-  xdg.configFile."fastfetch".source = ./dots/fastfetch;
-  xdg.configFile."niri".source = ./dots/niri;
-  xdg.configFile."helix".source = ./dots/helix;
-  xdg.configFile."superfile".source = ./dots/superfile;
-  xdg.configFile."waybar".source = ./dots/waybar;
-  xdg.configFile."wallpapers".source = ./dots/wallpapers;
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
   # plain files is through 'home.file'.
   home.file = {
