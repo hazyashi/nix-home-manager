@@ -139,9 +139,9 @@
         //     "type": "mouse",
         //     "key": "\u001b[36m│├\u001b[35mmouse ",
         // },
-        // {
+        //  {
         //     "type": "keyboard",
-        //     "key": "\u001b[36m│├\u001b[35mkeyboard",
+        //    "key": "\u001b[36m│├\u001b[35mkeyboard",
         // },
         {
             "type": "display",
