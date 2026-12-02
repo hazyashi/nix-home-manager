@@ -2,7 +2,7 @@
 {
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
   "logo": {
-        "source": "~/.config/fastfetch/yachiyo.png",
+        "source": "~/.config/fastfetch/uika.jpeg",
         /*for distro ascii art you can put a specific distro name or auto for your distro ascii. 
         to use a image insert the path into the source */
         "type": "auto",
