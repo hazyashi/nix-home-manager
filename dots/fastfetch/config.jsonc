@@ -7,13 +7,13 @@
         to use a image insert the path into the source */
         "type": "auto",
         /* if using distro ascii you can put "small" for a smaller logo*/
-        "height": 20,
-        "width": 40,
+        "height": 15,
+        "width": 30,
         "padding": {
             "top": 4,
             "bottom": 0,
             "left": 0,
-            "right": 3,
+            "right": 0,
          }
        },
         "display": {
