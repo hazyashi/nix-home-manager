@@ -123,11 +123,11 @@
             "type": "sound",
             "key": "\u001b[36m│├\u001b[35maudio ",
         }, 
-        {
-            "type": "command",
-            "key": "\u001b[36m│├\u001b[35mmouse ",
-            "text": "grep -E 'Name=' /proc/bus/input/devices | grep -E -i 'wireless'| cut -d'\"' -f2 | sort -u | head -n 1"
-        },
+       // {
+       //     "type": "command",
+       //     "key": "\u001b[36m│├\u001b[35mmouse ",
+       //     "text": "grep -E 'Name=' /proc/bus/input/devices | grep -E -i 'wireless'| cut -d'\"' -f2 | sort -u | head -n 1"
+       // },
         {
             "type": "command",
             "key": "\u001b[36m│├\u001b[35mkeyboard",
