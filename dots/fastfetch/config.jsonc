@@ -17,7 +17,7 @@
          }
        },
         "display": {
-                "separator": "❥ ",
+                "separator": "• ",
                  "color":  "blue"
        },
 
@@ -94,7 +94,7 @@
             "format": "\u001b[36m│{#Bold_Blue} Hardware‧₊ ˚  ⊹ ࣭ ⭑ . ₊ ⊹ ."
         },
         {
-            "type": "host",
+            "type": "board",
             "key": "\u001b[36m│├\u001b[35mhost  ",
             "format": "",
         },
@@ -128,11 +128,11 @@
        //     "key": "\u001b[36m│├\u001b[35mmouse ",
        //     "text": "grep -E 'Name=' /proc/bus/input/devices | grep -E -i 'wireless'| cut -d'\"' -f2 | sort -u | head -n 1"
        // },
-        {
-            "type": "command",
-            "key": "\u001b[36m│├\u001b[35mkeyboard",
-           "text": "lsusb | grep -E -i 'ASUSTek' | cut -d' ' -f7- | sort -u | head -n 1"
-        },
+       // {
+        //    "type": "command",
+        //    "key": "\u001b[36m│├\u001b[35mkeyboard",
+        //   "text": "lsusb | grep -E -i 'ASUSTek' | cut -d' ' -f7- | sort -u | head -n 1"
+        //},
         // I have a bug where the keyboard shows up twice on my pc so i comment these out and use manual commands instead shown above,
         // edit or comment those out if needed
         // {
