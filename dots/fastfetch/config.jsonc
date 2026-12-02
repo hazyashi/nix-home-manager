@@ -7,8 +7,8 @@
         to use a image insert the path into the source */
         "type": "auto",
         /* if using distro ascii you can put "small" for a smaller logo*/
-        "height": 20,
-        "width": 30,
+        "height": 25,
+        "width": 25,
         "padding": {
             "top": 4,
             "bottom": 0,
@@ -94,11 +94,6 @@
             "format": "\u001b[36m│{#Bold_Blue} Hardware‧₊ ˚  ⊹ ࣭ ⭑ . ₊ ⊹ ."
         },
         {
-            "type": "board",
-            "key": "\u001b[36m│├\u001b[35mhost  ",
-            "format": "",
-        },
-        {
             "type": "cpu",
             "key": "\u001b[36m│├\u001b[35mcpu   ",
             "format": "{1}",
@@ -113,6 +108,11 @@
             "key": "\u001b[36m│├\u001b[35mram   ",
             // format: used / total
             "format": "{1} / {2}"
+        },
+        {
+            "type": "board",
+            "key": "\u001b[36m│├\u001b[35mmobo  ",
+            "format": "",
         },
         {
             "type": "disk",
