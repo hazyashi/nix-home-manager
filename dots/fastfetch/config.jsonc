@@ -10,7 +10,7 @@
         "height": 15,
         "width": 30,
         "padding": {
-            "top": 4,
+            "top": 1,
             "bottom": 0,
             "left": 0,
             "right": 0,
@@ -26,10 +26,10 @@
         "modules": [
 
             "break",
-       {
-            "type": "custom",
-            "format": "   \u001b[31m❤    \u001b[32m❤    \u001b[33m❤    \u001b[34m❤    \u001b[35m❤    \u001b[36m❤    \u001b[37m❤    \u001b[90m❤   "
-       },
+      // {
+      //      "type": "custom",
+      //      "format": "   \u001b[31m❤    \u001b[32m❤    \u001b[33m❤    \u001b[34m❤    \u001b[35m❤    \u001b[36m❤    \u001b[37m❤    \u001b[90m❤   "
+      // },
        {
             "type":"title",
             "format":"{user-name-colored}{at-symbol-colored}{host-name-colored}"
@@ -149,7 +149,7 @@
         // },
         {
             "type": "display",
-            "key": "\u001b[36m│└\u001b[35mscreen ",
+            "key": "\u001b[36m│└\u001b[35mscreen",
         },
         {
             "type": "custom",
