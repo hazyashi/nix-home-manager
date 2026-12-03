@@ -71,6 +71,10 @@
             "key": "\u001b[36m│├\u001b[35mlanip ",
         },
         {
+            "type": "bios",
+            "key": "\u001b[36m│├\u001b[35mbios ",
+        },
+        {
             "type": "command",
             "key": "\u001b[36m│├\u001b[35mage   ",
             "format":"",
