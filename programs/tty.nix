@@ -3,6 +3,7 @@
   home.packages = with pkgs; [
    # cli utils
     git                # Version Control
+    github-cli
     helix              # Text Editor
     starship           # Shell Prompt
     yt-dlp
