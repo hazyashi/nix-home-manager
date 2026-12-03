@@ -42,6 +42,10 @@
             "type": "custom",
             "format": "\u001b[36m│{#Bold_Blue} Software‧₊ ˚  ⊹ ࣭ ⭑ . ₊ ⊹ . ",
        },
+        {
+            "type": "bios",
+            "key": "\u001b[36m│├\u001b[35mbios  ",
+        },
        {
             "type": "kernel",
             "key": "\u001b[36m│├\u001b[35mkernel",
@@ -70,11 +74,7 @@
             "type": "localip",
             "key": "\u001b[36m│├\u001b[35mlanip ",
         },
-        {
-            "type": "bios",
-            "key": "\u001b[36m│├\u001b[35mbios ",
-        },
-        {
+       {
             "type": "command",
             "key": "\u001b[36m│├\u001b[35mage   ",
             "format":"",
