@@ -149,7 +149,7 @@
         // },
         {
             "type": "display",
-            "key": "\u001b[36m│└\u001b[35mdisplay ",
+            "key": "\u001b[36m│└\u001b[35mscreen ",
         },
         {
             "type": "custom",
