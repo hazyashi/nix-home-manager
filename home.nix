@@ -6,8 +6,7 @@
   ./dots/bashrc.nix
   ./dots/starship.nix
   ./dots/git.nix
-  # Desktop Settings
-  ./dots/kde.nix
+  
   # Program imports
   ./programs/fonts.nix       # User Fonts
   ./programs/utils.nix       # General Utilities
