@@ -1,8 +1,8 @@
 { config, pkgs, ... }:
 {
   home.packages = with pkgs; [
-    davinci-resolve
-    openshot-qt
-    flowblade
+    # davinci-resolve
+    # openshot-qt
+    # flowblade
   ];
 }

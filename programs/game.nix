@@ -10,30 +10,30 @@
   # Launchers !!
   # steam
   # heroic
-  itch
+  # itch
   # prismlauncher
   # xivlauncher
   # sober - Not in Nixpkgs!!
   
   # Emulators !!
-  retroarch      # All in one
+  # retroarch      # All in one
   # dolphin-emu  # Wii / Gamecube
   # cemu         # Wii U
   # azahar       # 3DS                 
-  mgba           # Gba
+  # mgba           # Gba
   # ppsspp       # PSP
   # ryujinx-canary # Switch - Not in Nixpkgs!!
   # shadps4      # PS4
   #rpcs3          # PS3
   #pcsx2          # PS2
-  snes9x         # snes
+  # snes9x         # snes
   # Compatibility !!
-  protonplus
+  # protonplus
   # protontricks
 
   # Misc
   # cutentr
-  mcaselector
+  # mcaselector
   # chiaki-ng
   ]; 
 }
