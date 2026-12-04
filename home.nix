@@ -35,26 +35,26 @@
   home.homeDirectory = "/home/kanade";
 
 
-  # Desktop Entries
-  home.activation.linkDesktopApplications = {
-    after = [
-      "writeBoundary"
-      "createXdgUserDirectories"
-    ];
-    before = [ ];
-    data = ''
-      rm -rf ${config.xdg.dataHome}/nix-desktop-files/applications
-      mkdir -p ${config.xdg.dataHome}/nix-desktop-files/applications
-      cp -Lr ${config.home.homeDirectory}/.nix-profile/share/applications/* ${config.xdg.dataHome}/nix-desktop-files/applications/
-    '';
-  };
-  # XDG User Dirs!!
-  xdg.enable = true;
-  xdg.mime.enable = true;
-  xdg.systemDirs.data = [ "${config.xdg.dataHome}/nix-desktop-files"
-  "${config.home.homeDirectory}/.nix-profile/share"
-  ];
-  # This value determines the Home Manager release that your configuration is
+  # # Desktop Entries
+  # home.activation.linkDesktopApplications = {
+  #   after = [
+  #     "writeBoundary"
+  #     "createXdgUserDirectories"
+  #   ];
+  #   before = [ ];
+  #   data = ''
+  #     rm -rf ${config.xdg.dataHome}/nix-desktop-files/applications
+  #     mkdir -p ${config.xdg.dataHome}/nix-desktop-files/applications
+  #     cp -Lr ${config.home.homeDirectory}/.nix-profile/share/applications/* ${config.xdg.dataHome}/nix-desktop-files/applications/
+  #   '';
+  # };
+  # # XDG User Dirs!!
+  # xdg.enable = true;
+  # xdg.mime.enable = true;
+  # xdg.systemDirs.data = [ "${config.xdg.dataHome}/nix-desktop-files"
+  # "${config.home.homeDirectory}/.nix-profile/share"
+  # ];
+  # # This value determines the Home Manager release that your configuration is
   # compatible with. This helps avoid breakage when a new Home Manager release
   # introduces backwards incompatible changes.
   #
