@@ -58,7 +58,7 @@
         },
         {
             "type": "de",
-            "key": "\u001b[36m│├\u001b[35mwm    ",
+            "key": "\u001b[36m│├\u001b[35mde    ",
             "format": "",
         },
         {
@@ -100,7 +100,7 @@
         },
         {
             "type": "swap",
-            "key": "\u001b[36m│├\u001b[35mram   ",
+            "key": "\u001b[36m│├\u001b[35mswap  ",
             // format: used / total
             "format": "{1} / {2}"
         },
