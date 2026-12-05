@@ -72,7 +72,7 @@
         },
         {
             "type": "localip",
-            "key": "\u001b[36m│├\u001b[35mlanip ",
+            "key": "\u001b[36m│└\u001b[35mlanip ",
         },
        {
             "type": "custom",
@@ -142,13 +142,13 @@
         },
                {
             "type": "command",
-            "key": "\u001b[36m│├\u001b[35mage   ",
+            "key": "\u001b[36m\u001b[35mage   ",
             "format":"",
             "text": "birth_install=$(stat -c %W /); current=$(date +%s); time_progression=$((current - birth_install)); days_difference=$((time_progression / 86400)); echo $days_difference days"  
         },
         {
             "type": "uptime",
-            "key": "\u001b[36m│└\u001b[35muptime",
+            "key": "\u001b[36m\u001b[35muptime",
             "format": "",
         },
  
