@@ -7,5 +7,6 @@
       user.email = "hazyashi@proton.me";
       init.defaultBranch = "main";
       };
-    };  
+    };
+    programs.gh.enable = true;  
 }
