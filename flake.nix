@@ -21,7 +21,7 @@
     environment.systemPackages = with pkgs; [
 
       ];
-      homeConfigurations."kanade" = home-manager.lib.homeManagerConfiguration {
+      homeConfigurations."rania" = home-manager.lib.homeManagerConfiguration {
         inherit pkgs;
 
         # Specify your home configuration modules here, for example,
