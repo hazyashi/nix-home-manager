@@ -30,8 +30,8 @@
   targets.genericLinux.gpu.enable = false;
   # Home Manager needs a bit of information about you and the paths it should
   # manage.
-  home.username = "kanade";
-  home.homeDirectory = "/home/kanade";
+  home.username = "rania";
+  home.homeDirectory = "/home/rania";
 
 
   # # Desktop Entries
