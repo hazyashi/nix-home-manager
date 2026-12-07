@@ -9,6 +9,8 @@
     yt-dlp
     fastfetch
     hyfetch
+    ncdu
+    dust
     # tui utils
     btop-rocm          # System Monitor
     nvtopPackages.amd  # GPU Monitor
@@ -20,6 +22,7 @@
     termusic           # Music Player
     # Stupids
     oneko
+    cmatrix
 
   ];  
 }
