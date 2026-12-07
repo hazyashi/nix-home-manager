@@ -49,7 +49,7 @@ alias ls-flatpak='flatpak list' #self explanatory lmfao
 alias cpuinfo=`less /proc/cpuinfo`
 
 # Vencord lol
-alias vencord='sh -c "$(curl -sS https://raw.githubusercontent.com/Vendicated/VencordInstaller/main/install.sh)"'
+alias vencord='sh -c "$(curl -sS https://vencord.dev/install.sh)"'
 
 # yt-dlp aliases
 
