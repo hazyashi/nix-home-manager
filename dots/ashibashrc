@@ -50,6 +50,8 @@ alias cpuinfo=`less /proc/cpuinfo`
 
 # Vencord lol
 alias vencord='sh -c "$(curl -sS https://vencord.dev/install.sh)"'
+# XLM installer for XIV Launcher
+alias XLM='sh -c "$(curl -fsSL https://raw.githubusercontent.com/Blooym/xlm/main/setup/install-native.sh)"'
 
 # yt-dlp aliases
 
